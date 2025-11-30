@@ -1,0 +1,5 @@
+{
+  "name": "Lumina AI Studio",
+  "description": "A high-fidelity AI image generation studio featuring multi-resolution support (1K, 2K, 4K), varied aspect ratios, and batch generation capabilities using Google's Gemini models.",
+  "requestFramePermissions": []
+}
